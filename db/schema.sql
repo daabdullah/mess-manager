@@ -116,3 +116,21 @@ CREATE INDEX IF NOT EXISTS idx_accessories_paid_by ON accessories(paid_by);
 CREATE INDEX IF NOT EXISTS idx_bill_amounts_month ON bill_amounts(effective_month);
 CREATE INDEX IF NOT EXISTS idx_bill_fixed_shares_month ON bill_fixed_shares(month);
 CREATE INDEX IF NOT EXISTS idx_bill_fixed_shares_member_id ON bill_fixed_shares(member_id);
+
+-- backup_settings: one row (id = 'main') holding the Google Drive connection and the status of the last backup.
+-- It is NOT part of the backup files (the Google token must never end up in a downloadable file).
+CREATE TABLE IF NOT EXISTS backup_settings (
+  id TEXT PRIMARY KEY,
+  google_email TEXT,
+  refresh_token TEXT,
+  folder_id TEXT,
+  connected_at TEXT,
+  last_run_at TEXT,
+  last_ok_at TEXT,
+  last_status TEXT,
+  last_error TEXT,
+  last_file TEXT,
+  last_size INTEGER,
+  oauth_state TEXT,
+  oauth_state_expires TEXT
+);

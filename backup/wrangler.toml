@@ -1,0 +1,17 @@
+name = "mess-backup"
+main = "src/index.ts"
+compatibility_date = "2026-06-01"
+
+# Every day at 17:55 UTC = 11:55 PM in Dhaka (UTC+6).
+[triggers]
+crons = ["55 17 * * *"]
+
+# Same database as the app. Use the SAME database_id as in the Pages project (see ../wrangler.toml).
+[[d1_databases]]
+binding = "DB"
+database_name = "mess-db"
+database_id = "ad61089d-8bca-4389-8249-f45bf8eadf07"
+
+# Secrets (set once, never written in files):
+#   npx wrangler secret put GOOGLE_CLIENT_ID
+#   npx wrangler secret put GOOGLE_CLIENT_SECRET

@@ -1,4 +1,4 @@
-import { KeyRound, LayoutDashboard, Package, Receipt, ShoppingBasket, Users, UtensilsCrossed, type LucideIcon } from 'lucide-react'
+import { DatabaseBackup, KeyRound, LayoutDashboard, Package, Receipt, ShoppingBasket, Users, UtensilsCrossed, type LucideIcon } from 'lucide-react'
 import type { Tone } from '@/components/ui/icon-tile'
 
 export interface NavItem {
@@ -17,6 +17,7 @@ export const navItems: NavItem[] = [
   { to: '/accessories', label: 'Accessories', icon: Package, tone: 'purple', primary: true },
   { to: '/bills', label: 'Bills', icon: Receipt, tone: 'pink' },
   { to: '/members', label: 'Members', icon: Users, tone: 'teal' },
+  { to: '/backup', label: 'Backup', icon: DatabaseBackup, tone: 'green' },
   { to: '/users', label: 'Users', icon: KeyRound, tone: 'gray' },
 ]
 

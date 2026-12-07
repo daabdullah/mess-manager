@@ -2,6 +2,7 @@ import { BrowserRouter, Navigate, Route, Routes } from 'react-router'
 import AuthLayout from '@/components/AuthLayout'
 import Accessories from '@/pages/Accessories'
 import Bazar from '@/pages/Bazar'
+import Backup from '@/pages/Backup'
 import Bills from '@/pages/Bills'
 import Login from '@/pages/Login'
 import Meals from '@/pages/Meals'
@@ -22,6 +23,7 @@ export default function App() {
           <Route path="bills" element={<Bills />} />
           <Route path="summary" element={<Summary />} />
           <Route path="members" element={<Members />} />
+          <Route path="backup" element={<Backup />} />
           <Route path="users" element={<Users />} />
         </Route>
         <Route path="*" element={<Navigate to="/" replace />} />
